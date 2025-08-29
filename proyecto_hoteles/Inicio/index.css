@@ -1,0 +1,40 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    margin-bottom: 10px;
+    background-image: url("");
+    background-color: #f5efe1;
+}
+
+nav{
+    display: flex;
+    gap: 20px;
+}
+
+section{
+    display: flex;
+    gap: 20px;
+}
+
+.img1 {
+    margin: auto;
+    display: flex;
+}
+
+.infohotel{
+    color: #dce3e2;
+    background: linear-gradient(to top, rgba(104, 176, 171, 0.3), transparent);
+}
+
+body{
+    background-image: url("https://t3.ftcdn.net/jpg/07/73/47/64/360_F_773476423_eozVyZ36q88k8BDju0sdKshqcG19DnZh.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.hotelname{
+    background: linear-gradient(to top, rgba(104, 176, 171, 0.2), transparent);
+}
