@@ -52,7 +52,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
                 $_SESSION["contraseña"] = $_POST["contraseña"];
 
                 // Redirige al usuario a la página de inicio
-                header('Location: ../Inicio/index.php');
+                header('Location: ../Login/index.php');
             }
         }
     }

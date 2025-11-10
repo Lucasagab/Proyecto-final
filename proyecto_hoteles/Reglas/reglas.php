@@ -24,7 +24,7 @@ session_start();
             <!-- Enlaces a distintas secciones del sitio -->
             <a href="../Inicio/index.php">Inicio</a>
             <div class="separador">|</div>
-            <a href="../Habitaciones/habitaciones.php">Habitaciones</a>
+            <a href="../Habitaciones/hub.php">Habitaciones</a>
             <div class="separador">|</div>
             <a href="../Conversor/dist/index.php">Conversor de tokens</a>
             <div class="separador">|</div>

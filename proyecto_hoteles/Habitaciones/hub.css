@@ -1,0 +1,286 @@
+* {
+    box-sizing: border-box;
+}
+body {
+  text-align: center;
+  margin: 160px;
+}
+h1 {
+  font-size: 65px;
+  margin-bottom: 100px;
+}
+
+.contenedor {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 160px;
+  margin-left: -160px;
+}
+.habitacion {
+  display: flex;
+  align-items: center;
+  gap: 0px;
+}
+
+.habitacion1 {
+    margin-left: 0%; 
+    display: flex;
+    align-items: center;
+    gap: -0px;
+}
+.habitacion1 img {
+  max-width: 60%;
+  height: auto;
+  border: solid black 5px;
+}
+
+.infohab1 {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    max-width: 300px;
+    text-align: justify;
+}
+
+.habitacion1 h1 {
+    font-size: 50px;
+    margin: 0; 
+    margin-bottom: 20px; 
+    text-align: center;
+}
+
+.habitacion1 p {
+    margin: 0; 
+    width: 130%;
+    font-size: 20px;
+    text-align: justify; 
+}
+
+.habitacion1 h1 {
+ margin-right: 0%;
+}
+.contenedor2 {
+display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 150px;
+  margin-top: 20px;
+}
+.habitacion {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+}
+
+.habitacion2 {
+   
+    margin-left: 0%; 
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center; 
+    gap: 0px;
+}
+
+.habitacion2 {
+   
+    margin-left: 10%; 
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center; 
+    gap: 40px;
+}
+.habitacion2 img {
+max-width: 70%;
+height: auto;
+border: solid black 5px;
+margin-left: 100px;
+}
+.habitacion2 p {
+    width: 50%;
+    text-align: left; 
+}
+
+
+.infohab2 {
+    flex-direction: column;
+    width: 40%; 
+    max-width: 2000px; 
+    text-align: center;
+    margin-right: 100px;
+}
+
+.habitacion2 h1 {
+    font-size: 50px;
+    margin: 20; 
+    margin-bottom: 50px; 
+    margin-left: 200px;
+}
+
+.habitacion2 p {
+  margin-left: 100px;
+  width: 100%; 
+  font-size: 20px;
+  text-align: justify;
+}
+.contenedor3 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 150px;
+  margin-top: 20px;
+}
+.habitacion {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+}
+
+.habitacion3 {
+    margin-left: 0%; 
+    display: flex;
+    align-items: center;
+    gap: -0px;
+}
+.habitacion3 img {
+  max-width: 60%;
+  height: auto;
+  border: solid black 5px;
+ 
+}
+
+.infohab3 {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    max-width: 300px;
+    text-align: justify;
+}
+
+.habitacion3 h1 {
+    font-size: 50px;
+    margin: 0; 
+    margin-bottom: 20px; 
+    text-align: justify;
+}
+
+.habitacion3 p {
+    margin: 0; 
+    width: 100%;
+    font-size: 20px;
+    text-align: justify; 
+}
+.habitacion3 h1 {
+ margin-right: 0%;
+}
+.contenedor4 {
+display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 150px;
+  margin-top: 20px;
+}
+.habitacion {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+}
+
+.habitacion4 {
+   
+    margin-left: 0%; 
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center; 
+    gap: 0px;
+}
+
+.habitacion4 {
+   
+    margin-left: 10%; 
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center; 
+    gap: 40px;
+}
+.habitacion4 img {
+max-width: 70%;
+height: auto;
+border: solid black 5px;
+margin-left: 100px;
+}
+.habitacion4 p {
+    width: 50%;
+    text-align: left; 
+}
+
+
+.infohab4 {
+    flex-direction: column;
+    width: 40%; 
+    max-width: 2000px; 
+    text-align: right;
+    margin-right: 100px;
+}
+
+.habitacion4 h1 {
+    font-size: 50px;
+    margin: 20; 
+    margin-bottom: 50px; 
+    margin-left: 200px;
+}
+
+.habitacion4 p {
+  margin-left: 200px;
+  width: 100%; 
+  font-size: 20px;
+}
+
+.dropdown-container {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-button {
+  cursor: pointer;
+  border: solid black 5px;
+  max-width: 60%;
+  height: auto;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%; /* justo debajo de la imagen */
+  left: 50%;
+  transform: translateX(-50%); /* centra horizontalmente */
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+  padding: 10px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+  border-radius: 5px;
+}
+
+.dropdown-content.show {
+  display: block;
+}
+
+.dropdown-content button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.dropdown-content button:hover {
+  background-color: #45a049;
+}
